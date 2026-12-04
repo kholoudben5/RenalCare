@@ -1,0 +1,4 @@
+import numpy as np
+A= A= np.random.ranint(1,11,(3,3))
+B= np.random.ranint(1,11,(3,3))
+print()
