@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="RenalCare - خطتي الغذائية"><title>خطتي الغذائية | RenalCare</title><link rel="stylesheet" href="style.css"></head>
+<body class="food-page food-reference-layout"><div class="layout"><aside class="sidebar">
+ <a class="brand" href="appointments.html" aria-label="RenalCare">
+  <svg class="brand-mark" viewBox="0 0 64 54" role="img" aria-label="RenalCare logo">
+   <path d="M24 8C14 1 5 9 6 22c1 10 7 18 15 18 6 0 9-5 9-12V17c0-4-2-7-6-9Z" fill="#08765d"/>
+   <path d="M40 8c10-7 19 1 18 14-1 10-7 18-15 18-6 0-9-5-9-12V17c0-4 2-7 6-9Z" fill="#08765d"/>
+   <path d="M30 16c-5 3-7 8-6 14m10-14c5 3 7 8 6 14M32 13v31" fill="none" stroke="#fffaf8" stroke-width="3" stroke-linecap="round"/>
+   <path d="M32 43v7" stroke="#08765d" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <span>RenalCare</span>
+ </a>
+ <nav class="nav">
+  <a href="appointments.html" data-nav="appointments"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span>مواعيدي</span></a>
+  <a href="appointments.html#reminders"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2" transform="rotate(-35 12 14)"/><path d="m8 16 8-8"/></svg><span>تذكيرات الأدوية</span></a>
+  <a href="food.html" data-nav="food"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v7m4-7v7M6 3v18M18 3c-3 3-4 7-4 11h4v7M18 3v18"/></svg><span>خطتي الغذائية</span></a>
+  <a href="support.html" data-nav="support"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 10v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>دعم المرضى</span></a>
+ </nav>
+</aside>
+<main class="food-main">
+ <section class="food-top-banner">
+  <img src="images/food_hero_art.jpg" alt="" class="food-top-art">
+  <div class="food-top-copy"><span>مرحباً</span><h1>خطتي الغذائية</h1><p>أفكار متنوعة لوجبات يومية تساعدك على اكتشاف خيارات غذائية مختلفة.</p></div>
+ </section>
+
+ <section class="food-menu-heading">
+  <div><h2>الوصفات والقيم الغذائية</h2><p>تتغير اقتراحات الوجبات كل يوم من قائمة وصفات متنوعة، ولكل وصفة قيمها الغذائية.</p></div>
+  <label class="food-filter"><span class="visually-hidden">تصفية الوصفات حسب الوجبة</span><select id="mealFilter"><option value="all">كل الوصفات</option><option value="breakfast">الفطور</option><option value="snack-am">وجبة خفيفة صباحية</option><option value="lunch">الغداء</option><option value="salad">السلطات</option><option value="snack-pm">وجبة خفيفة مسائية</option></select></label>
+ </section>
+ <div id="dailyRecipeSections" aria-live="polite"></div>
+ <div class="food-legend" aria-label="مفتاح القيم الغذائية"><span><b>Kcal</b> السعرات</span><span><b>Ss</b> سكريات بسيطة (غ)</span><span><b>Sc</b> سكريات معقدة (غ)</span><span><b>P</b> بروتين (غ)</span><span><b>L</b> دهون (غ)</span><span><b>Fibre</b> ألياف (غ)</span><span><b>K</b> بوتاسيوم (ملغ)</span></div>
+ <button class="btn btn-outline food-more" id="toggleAll" type="button">عرض كل الوصفات</button>
+ <section class="food-bottom-grid">
+  <article class="card"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11Z"/></svg>اختيارات متنوعة</h2><p>جرّب تنويع مكونات وجباتك، مع الانتباه إلى حجم الحصة وطريقة التحضير.</p></article>
+  <article class="card"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2s6 7 6 12a6 6 0 0 1-12 0c0-5 6-12 6-12Z"/></svg>السوائل والملح</h2><p>اتبع كمية السوائل والملح التي حددها الطبيب أو أخصائية التغذية، ولا تفرض قيوداً إضافية من تلقاء نفسك.</p></article>
+  <article class="card"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-9 5-14 15-14 0 10-5 15-14 15"/><path d="M5 19 13 11"/></svg>البوتاسيوم والفوسفور</h2><p>تختلف الاحتياجات من مريض لآخر؛ اختر الأطعمة والكميات حسب التحاليل وتعليمات فريق الرعاية.</p></article>
+ </section>
+
+</main>
+</div><div class="toast" id="toast" role="status"></div><script src="script.js"></script><script>document.querySelectorAll('[data-nav="food"]').forEach(a=>a.classList.add('active'));</script></body></html>
