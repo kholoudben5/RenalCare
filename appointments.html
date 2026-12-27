@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="RenalCare - متابعة الرعاية الصحية والغذائية"><title>مواعيدي | RenalCare</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="layout">
+<aside class="sidebar">
+ <a class="brand" href="appointments.html" aria-label="RenalCare">
+  <svg class="brand-mark" viewBox="0 0 64 54" role="img" aria-label="RenalCare logo">
+   <path d="M24 8C14 1 5 9 6 22c1 10 7 18 15 18 6 0 9-5 9-12V17c0-4-2-7-6-9Z" fill="#08765d"/>
+   <path d="M40 8c10-7 19 1 18 14-1 10-7 18-15 18-6 0-9-5-9-12V17c0-4 2-7 6-9Z" fill="#08765d"/>
+   <path d="M30 16c-5 3-7 8-6 14m10-14c5 3 7 8 6 14M32 13v31" fill="none" stroke="#fffaf8" stroke-width="3" stroke-linecap="round"/>
+   <path d="M32 43v7" stroke="#08765d" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <span>RenalCare</span>
+ </a>
+ <nav class="nav">
+  <a href="appointments.html" data-nav="appointments"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span>مواعيدي</span></a>
+  <a href="appointments.html#reminders"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2" transform="rotate(-35 12 14)"/><path d="m8 16 8-8"/></svg><span>تذكيرات الأدوية</span></a>
+  <a href="food.html" data-nav="food"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v7m4-7v7M6 3v18M18 3c-3 3-4 7-4 11h4v7M18 3v18"/></svg><span>خطتي الغذائية</span></a>
+  <a href="support.html" data-nav="support"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 10v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>دعم المرضى</span></a>
+  <a href="./logout.php">تسجيل الخروج</a>
+</nav>
+</aside>
+<main><header class="page-title"><h1>مواعيدي</h1></header><img class="banner" src="images/appointments_banner.jpg" alt="مواعيدي">
+<div class="grid-2">
+ <section class="card">
+  <h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M12 13v5m-2.5-2.5h5"/></svg>إضافة موعد</h2>
+  <form id="appointmentForm">
+   <label class="field">نوع الموعد<select id="apptType" required><option value="">اختر نوع الموعد</option><option>فحص عند الطبيب</option><option>جلسة تصفية</option><option>تحاليل دورية</option><option>موعد آخر</option></select></label>
+   <label class="field">التاريخ<input id="apptDate" type="date" required></label>
+   <label class="field">الساعة<input id="apptTime" type="time" required></label>
+   <label class="field">التذكير (للتسجيل فقط، التنبيهات غير مفعّلة بعد)<select id="apptReminder"><option>بدون تذكير</option><option>قبل يوم</option><option>قبل ساعتين</option><option>قبل ساعة</option></select></label>
+   <button class="btn full" type="submit">حفظ الموعد</button>
+  </form>
+ </section>
+ <div class="stack">
+  <section class="card mint-card"><h2 style="margin:0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>مواعيدي</h2><p class="muted small" style="margin:6px 0 0">أضف مواعيدك من النموذج لمتابعتها هنا. تُحفظ المواعيد على هذا الجهاز فقط، ولا تصل تنبيهات خارج التطبيق حالياً.</p></section>
+  <div id="appointmentsList" class="appt-list" aria-live="polite"></div>
+  <section class="card" id="reminders"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8m4 13h4"/></svg>تذكيرات الأدوية</h2><p class="muted" style="line-height:1.9">ميزة تذكيرات الأدوية ستتوفر قريباً. إلى ذلك الحين، التزم بأدويتك ومواعيدها كما حددها طبيبك.</p><button class="btn btn-outline" type="button" data-toast="هذه الميزة ستتوفر قريباً.">إعداد التذكيرات</button></section>
+ </div>
+</div>
+</main></div><div class="toast" id="toast" role="status"></div><script src="./appointments.js"></script><script>document.querySelectorAll('[data-nav="appointments"]').forEach(a=>a.classList.add('active'));</script></body></html>
