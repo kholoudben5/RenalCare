@@ -2,7 +2,7 @@
 
 header("Content-Type: application/json; charset=UTF-8");
 
-require_once __DIR__ . "/../config/database.php";
+require_once __DIR__ . "/../config/db.php";
 
 try {
     $sql = "SELECT id, author_name, message, created_at
