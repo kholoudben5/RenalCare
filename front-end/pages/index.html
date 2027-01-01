@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RenalCare | صفحة البداية</title>
+
+  <style>
+    :root {
+      --cream: #fbf5ef;
+      --green: #0b4938;
+      --mint: #dcefe4;
+      --border: #e9e1d9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--green);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .page {
+      width: min(1240px, calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      padding-block: 20px;
+    }
+
+    .logo {
+      display: block;
+      width: min(165px, 40vw);
+      height: auto;
+    }
+
+    .welcome-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(24px, 4vw, 52px);
+      padding-block: 16px 40px;
+    }
+
+    .intro {
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 14px;
+      font-size: clamp(30px, 4vw, 56px);
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      display: inline-block;
+      margin: 0;
+      padding: 8px 20px;
+      border-radius: 999px;
+      background: var(--mint);
+      font-size: clamp(16px, 2vw, 23px);
+    }
+
+    .purpose {
+      margin-top: 26px;
+      padding: clamp(20px, 3vw, 34px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: white;
+      box-shadow: 0 8px 24px rgb(11 73 56 / 7%);
+    }
+
+    .purpose h2 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 2.5vw, 32px);
+    }
+
+    .purpose p {
+      margin: 0;
+      color: #465d54;
+      font-size: clamp(16px, 1.6vw, 20px);
+    }
+
+    .welcome-actions {
+      display: grid;
+      gap: 10px;
+      width: min(100%, 300px);
+      margin: 22px auto 0;
+      text-align: center;
+    }
+
+    .action-link {
+      display: block;
+      padding: 11px 20px;
+      border: 1px solid var(--green);
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background-color 180ms ease;
+    }
+
+    .login-button {
+      background: var(--green);
+      color: white;
+      box-shadow: 0 5px 12px rgb(11 73 56 / 18%);
+    }
+
+    .login-button:hover {
+      background: #07392c;
+    }
+
+    .register-button {
+      background: var(--mint);
+      color: var(--green);
+    }
+
+    .register-button:hover {
+      background: #cce6d7;
+    }
+
+    .action-link:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 3px;
+    }
+
+    .register-hint {
+      margin: 2px 0 0;
+      color: #465d54;
+      font-size: 14px;
+    }
+
+    .kidney-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 28px;
+    }
+
+    @media (max-width: 680px) {
+      .page {
+        width: calc(100% - 32px);
+      }
+
+      .welcome-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .kidney-image {
+        max-width: 420px;
+        margin-inline: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <header class="site-header">
+      <img class="logo" src="../images/renalcare-logo.png" alt="RenalCare">
+    </header>
+
+    <main class="welcome-layout">
+      <div>
+        <div class="intro">
+          <h1>مرحبًا بك في <bdi lang="en">RenalCare</bdi></h1>
+          <p class="subtitle">متابعتك الصحية، خطوة بخطوة</p>
+        </div>
+
+        <section class="purpose" aria-labelledby="purpose-title">
+          <h2 id="purpose-title">كيف يساعدك التطبيق؟</h2>
+          <p>
+            سجّل مواعيد الفحص والتصفية والتحاليل،
+            ونظّم تذكيرات الأدوية وخطتك الغذائية في مكان واحد.
+          </p>
+        </section>
+
+        <div class="welcome-actions">
+            
+          <a class="action-link login-button" href="./login.html">
+            تسجيل الدخول
+          </a>
+
+
+          <a class="action-link register-button" href="./register.html">
+            إنشاء حساب
+          </a>
+        </div>
+      </div>
+
+      <img class="kidney-image"
+           src="../images/kidneys.png"
+           width="624"
+           height="769"
+           alt="رسمة للكليتين تحيط بهما أوراق خضراء">
+    </main>
+  </div>
+</body>
+</html>
