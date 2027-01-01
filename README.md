@@ -1,36 +1,21 @@
 # RenalCare
 
-**RenalCare** is a web based patient support and management platform designed to help kidney patients organize their medical appointments,track daily medication reminders,and share supportive messages within a safe community.
----
+A web app that helps kidney patients manage appointments and medications, browse meal ideas and share support messages.
 
-## Features
+**Stack:** HTML, CSS, JavaScript, PHP (PDO), MySQL / MariaDB.
 
-- **Appointments Management:** View, add, and manage medical appointments.
-- **Medication Reminders:** Add daily, twice-daily,or weekly medication reminders and mark doses as taken or upcoming (embedded directly inside the Appointments page).
-- **Community Support:** Post and read encouraging messages from other patients.
-- **Recipes/ Nutrition:** Backend support for retrieving kidney-friendly recipes.
-- **User Authentication:** Register, log in, and log out functionality.
+## Run it with XAMPP
+1. Copy the project folder into `xampp/htdocs/RenalCare`.
+2. Start Apache and MySQL.
+3. In phpMyAdmin, import `back-end/config/database.sql`.
+4. Open http://localhost/RenalCare/front-end/pages/index.html
+5. Create an account, then log in.
 
----
+## Structure
+- `front-end/pages`, `css`, `js`, `images`: the interface
+- `back-end/api`: PHP endpoints
+- `back-end/config`: database connection and schema
 
-## Project Structure
-
-```text
-RenalCare/
-├── frontend/
-│   ├── pages/          # HTML pages (e.g., appointments.html, support.html, login.html)
-│   ├── css/            # Stylesheets
-│   └── js/             # Frontend JavaScript files
-└── back-end/
-    ├── config/         # Database connection (db.php / database.php)
-    └── api/            # PHP endpoints
-        ├── add_medication.php
-        ├── add_post.php
-        ├── appointments.php
-        ├── get_posts.php
-        ├── get_recips.php
-        ├── login.php
-        ├── logout.php
-        ├── register.php
-        ├── reminders.php
-        └── update_status.php
+## Limitations
+- Medication and appointment reminders are records only; no notifications are sent.
+- Meal ideas are fixed in `front-end/js/script.js`.

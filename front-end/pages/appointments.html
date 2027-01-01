@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="RenalCare - متابعة الرعاية الصحية والغذائية"><title>مواعيدي | RenalCare</title><link rel="stylesheet" href="../css/style.css"></head>
 <body><div class="layout">
 <aside class="sidebar">
- <a class="brand" href="appointments.html" aria-label="RenalCare">
+ <a class="brand" href="dashboard.html" aria-label="RenalCare">
   <svg class="brand-mark" viewBox="0 0 64 54" role="img" aria-label="RenalCare logo">
    <path d="M24 8C14 1 5 9 6 22c1 10 7 18 15 18 6 0 9-5 9-12V17c0-4-2-7-6-9Z" fill="#08765d"/>
    <path d="M40 8c10-7 19 1 18 14-1 10-7 18-15 18-6 0-9-5-9-12V17c0-4 2-7 6-9Z" fill="#08765d"/>
@@ -13,7 +13,7 @@
  </a>
  <nav class="nav">
   <a href="appointments.html" data-nav="appointments"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span>مواعيدي</span></a>
-  <a href="appointments.html#reminders"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2" transform="rotate(-35 12 14)"/><path d="m8 16 8-8"/></svg><span>تذكيرات الأدوية</span></a>
+  <a href="../../back-end/api/reminders.php"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2" transform="rotate(-35 12 14)"/><path d="m8 16 8-8"/></svg><span>تذكيرات الأدوية</span></a>
   <a href="food.html" data-nav="food"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v7m4-7v7M6 3v18M18 3c-3 3-4 7-4 11h4v7M18 3v18"/></svg><span>خطتي الغذائية</span></a>
   <a href="support.html" data-nav="support"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m7-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm13 10v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>دعم المرضى</span></a>
   <a href="../../back-end/api/logout.php">تسجيل الخروج</a>
@@ -32,9 +32,9 @@
   </form>
  </section>
  <div class="stack">
-  <section class="card mint-card"><h2 style="margin:0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>مواعيدي</h2><p class="muted small" style="margin:6px 0 0">أضف مواعيدك من النموذج لمتابعتها هنا. تُحفظ المواعيد على هذا الجهاز فقط، ولا تصل تنبيهات خارج التطبيق حالياً.</p></section>
+  <section class="card mint-card"><h2 style="margin:0"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg>مواعيدي</h2><p class="muted small" style="margin:6px 0 0">أضف مواعيدك من النموذج لمتابعتها هنا. تُحفظ المواعيد في حسابك، ولا تصل تنبيهات خارج التطبيق حالياً.</p></section>
   <div id="appointmentsList" class="appt-list" aria-live="polite"></div>
-  <section class="card" id="reminders"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8m4 13h4"/></svg>تذكيرات الأدوية</h2><p class="muted" style="line-height:1.9">ميزة تذكيرات الأدوية ستتوفر قريباً. إلى ذلك الحين، التزم بأدويتك ومواعيدها كما حددها طبيبك.</p><a class="btn btn-outline" href="../../back-end/api/reminders.php">إعداد التذكيرات</a></section>
+  <section class="card" id="reminders"><h2><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8m4 13h4"/></svg>تذكيرات الأدوية</h2><p class="muted" style="line-height:1.9">أضف أدويتك وسجّل ما أخذته. التزم بمواعيدها كما حددها طبيبك.</p><a class="btn btn-outline" href="../../back-end/api/reminders.php">إعداد التذكيرات</a></section>
  </div>
 </div>
 </main></div><div class="toast" id="toast" role="status"></div><script src="../js/appointments.js"></script><script>document.querySelectorAll('[data-nav="appointments"]').forEach(a=>a.classList.add('active'));</script></body></html>

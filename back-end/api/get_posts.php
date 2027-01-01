@@ -1,8 +1,10 @@
 <?php
 
+require_once __DIR__ . "/auth.php";
+
 header("Content-Type: application/json; charset=UTF-8");
 
-require_once __DIR__ . "/database.php";
+require_once __DIR__ . "/../config/database.php";
 
 try {
     $sql = "SELECT id, author_name, message, created_at

@@ -219,7 +219,7 @@ desc: 'طبق عدس + ملعقة زيت زيتون',
                 const card = el('article', 'food-recipe food-fixed-recipe');
 
                 const img = document.createElement('img');
-                img.src = 'images/' + recipe.photo;
+                img.src = '../images/' + recipe.photo;
                 img.alt = recipe.name;
                 img.loading = 'lazy';
 
@@ -284,7 +284,7 @@ if (sf) {
 
     const getPosts = async () => {
         try {
-            const response = await fetch('./get_posts.php');
+            const response = await fetch('../../back-end/api/get_posts.php');
 
             if (!response.ok) {
                 throw new Error('Failed to load posts');
@@ -347,7 +347,7 @@ if (sf) {
         if (!message) return;
 
         try {
-            const response = await fetch('./add_post.php', {
+            const response = await fetch('../../back-end/api/add_post.php', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'

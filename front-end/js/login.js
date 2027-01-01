@@ -35,7 +35,7 @@
 
       if (result.ok) {
         sessionStorage.setItem(sessionKey, "yes");
-        window.location.href = "./appointments.html";
+        window.location.href = "./dashboard.html";
       } else {
         message.textContent = result.message;
       }

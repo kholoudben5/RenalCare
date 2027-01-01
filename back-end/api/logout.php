@@ -20,5 +20,5 @@ if (strpos($_SERVER['HTTP_ACCEPT'] ?? '', 'application/json') !== false) {
 }
 
 // "logged_out" tells login.js to clear the sessionStorage flag
-header('Location: login.html?logged_out=1');
+header('Location: ../../front-end/pages/login.html?logged_out=1');
 exit;

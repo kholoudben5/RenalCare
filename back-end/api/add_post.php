@@ -1,8 +1,10 @@
 <?php
 
+require_once __DIR__ . "/auth.php";
+
 header("Content-Type: application/json; charset=UTF-8");
 
-require_once __DIR__ . "/database.php";
+require_once __DIR__ . "/../config/database.php";
 
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     http_response_code(405);
@@ -12,7 +14,7 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST") {
 
 $data = json_decode(file_get_contents("php://input"), true);
 
-$authorName = trim($data["author_name"] ?? "");
+$authorName = $_SESSION["full_name"]; // taken from the session, not the browser
 $message = trim($data["message"] ?? "");
 
 if ($authorName === "" || $message === "") {
@@ -21,7 +23,7 @@ if ($authorName === "" || $message === "") {
     exit;
 }
 
-if (strlen($authorName) > 100 || strlen($message) > 400) {
+if (!preg_match('/^.{1,400}$/su', $message)) {
     http_response_code(400);
     echo json_encode(["error" => "Input is too long"]);
     exit;
